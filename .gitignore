@@ -1,0 +1,24 @@
+# Eclipse
+.project
+.classpath
+.settings/
+.bin/
+
+# Build outputs
+target/
+build/
+bin/
+dist/
+
+# Logs & temp
+*.log
+*.tmp
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven / Gradle (nếu dùng)
+.mvn/wrapper/maven-wrapper.jar
+.gradle/
